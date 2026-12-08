@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Jarvis AI</string>
+    <string name="notif_listener_label">Jarvis Notification Reader</string>
+    <string name="accessibility_service_label">Jarvis Assistive Control</string>
+    <string name="accessibility_service_desc">Allows Jarvis AI to read visible screen elements and perform user-authorized navigation, scrolling, or taps only when you explicitly ask.</string>
+    <string name="voice_channel_name">Jarvis Voice Link</string>
+    <string name="voice_channel_desc">Visible indicator whenever Jarvis microphone listening or Live Voice is active.</string>
+    <string name="routine_channel_name">Jarvis Automation &amp; Reminders</string>
+    <string name="routine_channel_desc">Scheduled routines, reminders, and automation execution alerts.</string>
+    <string name="nav_core">Core</string>
+    <string name="nav_comms">Comms</string>
+    <string name="nav_routines">Routines</string>
+    <string name="nav_systems">Systems</string>
+    <string name="mode_live_voice">Live Voice</string>
+    <string name="mode_command">Command</string>
+    <string name="status_standby">CORE STANDBY</string>
+    <string name="status_listening">LISTENING</string>
+    <string name="status_thinking">PROCESSING</string>
+    <string name="status_speaking">SPEAKING</string>
+    <string name="status_live_connecting">ESTABLISHING LIVE LINK</string>
+    <string name="status_live_active">GEMINI LIVE ACTIVE</string>
+    <string name="status_awaiting_auth">AWAITING AUTHORIZATION</string>
+    <string name="cd_arc_core">Jarvis Arc Reactor AI Core. Tap to start or stop voice interaction.</string>
+    <string name="cd_hud_backdrop">Futuristic dark cobalt holographic grid backdrop</string>
+    <string name="cd_send_command">Send message to Jarvis</string>
+    <string name="cd_voice_input">Speak command to Jarvis</string>
+    <string name="cd_stop_voice">Stop speaking or listening</string>
+    <string name="cd_new_session">Start new conversation session</string>
+    <string name="cd_add_routine">Create automation routine</string>
+    <string name="cd_delete_item">Delete item</string>
+    <string name="cd_run_routine">Execute routine now</string>
+    <string name="confirm_action_title">Authorization Required</string>
+    <string name="confirm_approve">Authorize &amp; Execute</string>
+    <string name="confirm_cancel">Cancel</string>
+    <string name="quick_tile_label">Ask Jarvis</string>
+    <string name="assist_overlay_hint">Ask Jarvis to control your phone...</string>
+</resources>
